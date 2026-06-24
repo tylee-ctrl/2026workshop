@@ -22,4 +22,4 @@ Apps Script 會操作 Google Sheet 的第一個工作表，並自動建立標題
 
 ## GitHub Pages
 
-Pages 網址：尚未部署
+Pages 網址：https://tylee-ctrl.github.io/2026workshop/
